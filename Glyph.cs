@@ -1,0 +1,1 @@
+namespace VRRecorder { internal enum Glyph { POV0,POV1,Front0,Front1,Back0,Back1,Left0,Left1,Right0,Right1,Top0,Top1,Director0,Director1,Q72030,Q72060,Q108030,Q108060,Q144030,Q144060,Q4K30,Q4K60,Edit,Play,Pause,Slot1,Slot2,Slot3,Cams0,Tab0,Size0,Cams1,Tab1,Size1,Rec,Stop,Zoom0,Zoom1,Up,Down,Left,Right,Push0,Push1,Reset,Close,Save,Use,Prev,Next,Reload,Return } }

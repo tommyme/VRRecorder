@@ -1,0 +1,39 @@
+<vertical spacing='0.35' child-align='MiddleCenter' vertical-fit='PreferredSize'>
+ <text id='heading' text='REC' font-size='3.7' align='Center' color='#65E7DE' pref-width='76' pref-height='5'/>
+ <horizontal spacing='0.7' child-align='MiddleCenter'>
+  <button text=' ' on-click='b0' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b1' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b2' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b3' pref-width='17' pref-height='6.6'/>
+ </horizontal>
+ <horizontal spacing='0.7' child-align='MiddleCenter'>
+  <button text=' ' on-click='b4' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b5' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b6' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b7' pref-width='17' pref-height='6.6'/>
+ </horizontal>
+ <horizontal spacing='0.7' child-align='MiddleCenter'>
+  <button text=' ' on-click='b8' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b9' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b10' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b11' pref-width='17' pref-height='6.6'/>
+ </horizontal>
+ <horizontal spacing='0.7' child-align='MiddleCenter'>
+  <button text=' ' on-click='b12' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b13' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b14' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b15' pref-width='17' pref-height='6.6'/>
+ </horizontal>
+ <horizontal spacing='0.7' child-align='MiddleCenter'>
+  <button text=' ' on-click='b16' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b17' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b18' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b19' pref-width='17' pref-height='6.6'/>
+ </horizontal>
+ <horizontal spacing='0.7' child-align='MiddleCenter'>
+  <button text=' ' on-click='b20' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b21' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b22' pref-width='17' pref-height='6.6'/>
+  <button text=' ' on-click='b23' pref-width='17' pref-height='6.6'/>
+ </horizontal>
+</vertical>

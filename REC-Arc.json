@@ -1,0 +1,70 @@
+{
+  "syncToSong": true,
+  "loop": true,
+  "frames": [
+    {
+      "position": {
+        "x": 0,
+        "y": 1.2,
+        "z": 3
+      },
+      "rotation": {
+        "x": 3,
+        "y": 180,
+        "z": 0
+      },
+      "FOV": 55,
+      "duration": 0,
+      "holdTime": 1,
+      "transition": "Eased"
+    },
+    {
+      "position": {
+        "x": 1.95,
+        "y": 1.55,
+        "z": 2.5
+      },
+      "rotation": {
+        "x": 9,
+        "y": 218,
+        "z": 0
+      },
+      "FOV": 54,
+      "duration": 5,
+      "holdTime": 1,
+      "transition": "Eased"
+    },
+    {
+      "position": {
+        "x": -1.5,
+        "y": 1.4,
+        "z": -3
+      },
+      "rotation": {
+        "x": 6,
+        "y": 26,
+        "z": 0
+      },
+      "FOV": 59,
+      "duration": 0,
+      "holdTime": 1,
+      "transition": "Eased"
+    },
+    {
+      "position": {
+        "x": 1.5,
+        "y": 1.9,
+        "z": -3
+      },
+      "rotation": {
+        "x": 15,
+        "y": -26,
+        "z": 0
+      },
+      "FOV": 60,
+      "duration": 6,
+      "holdTime": 1,
+      "transition": "Eased"
+    }
+  ]
+}

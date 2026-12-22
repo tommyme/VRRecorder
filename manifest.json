@@ -1,0 +1,1 @@
+{"id":"VRRecorder","name":"VR Recorder","author":"VRRecorder","version":"2.5.0","gameVersion":"1.40.8","description":"Multi-camera recording in Solo.","dependsOn":{"BSIPA":"^4.3.6","BeatSaberMarkupLanguage":"^1.12.5","ReeCamera":"^0.0.5"}}
